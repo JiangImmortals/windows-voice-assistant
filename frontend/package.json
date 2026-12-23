@@ -1,0 +1,9 @@
+{
+  "name": "xiaozhi-windows",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "vite build"},
+  "dependencies": {"vue": "3.5.47"},
+  "devDependencies": {"@vitejs/plugin-vue": "6.0.1", "vite": "7.2.2"}
+}
+

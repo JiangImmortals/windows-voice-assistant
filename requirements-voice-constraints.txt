@@ -1,0 +1,6 @@
+pyarrow==20.0.0
+fsspec==2023.6.0
+scipy==1.13.1
+numba==0.60.0
+setuptools==80.9.0
+

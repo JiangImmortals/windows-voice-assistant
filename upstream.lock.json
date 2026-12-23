@@ -1,0 +1,18 @@
+{
+  "xiaozhi-esp32": {
+    "repo": "https://github.com/78/xiaozhi-esp32.git",
+    "commit": "aef367f23bea76b31ba5e95ce29efd8ed9a81a8c",
+    "paths": ["docs"]
+  },
+  "xiaozhi-esp32-server": {
+    "repo": "https://github.com/xinnan-tech/xiaozhi-esp32-server.git",
+    "commit": "f7374a34765c994c5532e5b4141bb34117f19967",
+    "paths": ["main/xiaozhi-server"]
+  },
+  "voiceprint-api": {
+    "repo": "https://github.com/xinnan-tech/voiceprint-api.git",
+    "commit": "9ffadb1854900b2f7fa7e78978a363457083754f",
+    "paths": ["app"]
+  }
+}
+

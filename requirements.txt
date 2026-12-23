@@ -1,0 +1,16 @@
+fastapi==0.166.0
+uvicorn==0.56.0
+httpx==0.29.0
+websockets==17.4
+numpy==2.5.5
+scipy==1.17.1
+sounddevice==0.5.3
+pywebrtc-audio==0.2.0
+pywebview==6.2.1
+pythonnet==3.2.1
+pywin32==312
+pystray==0.19.5
+pillow==13.0.0
+
+mcp==2.3.0
+PyYAML==6.0.3
